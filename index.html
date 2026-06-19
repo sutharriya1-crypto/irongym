@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IronPeak Gym — Mumbai's #1 Premium Fitness Center</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<nav id="mainNav">
+  <a href="#home" class="logo">Iron<em>Peak</em></a>
+  <ul class="nav-links">
+    <li><a href="#features">Facilities</a></li>
+    <li><a href="#membership">Plans</a></li>
+    <li><a href="#trainers">Trainers</a></li>
+    <li><a href="#bmi">BMI</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#membership" class="nav-join">Join Free</a>
+  <button class="ham" id="hamBtn" onclick="toggleMob()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mob-nav" id="mobNav">
+  <a href="#features" onclick="toggleMob()">Facilities</a>
+  <a href="#membership" onclick="toggleMob()">Plans</a>
+  <a href="#trainers" onclick="toggleMob()">Trainers</a>
+  <a href="#bmi" onclick="toggleMob()">BMI Calculator</a>
+  <a href="#testimonials" onclick="toggleMob()">Reviews</a>
+  <a href="#contact" onclick="toggleMob()">Contact</a>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-badge"><span>🏆</span> Mumbai's #1 Premium Gym</div>
+      <h1>
+        Transform<br>
+        <span class="line-accent">Your Body,</span><br>
+        <span class="line-stroke">Transform</span><br>
+        Your Life
+      </h1>
+      <p class="hero-desc">Stop dreaming. Start lifting. IronPeak gives you elite equipment, certified coaches, and a community that refuses to let you quit — all under one roof in Andheri West.</p>
+      <div class="hero-btns">
+        <a href="#membership" class="btn-neon">🔥 Start Free Trial</a>
+        <a href="#features" class="btn-ghost">Explore Facilities</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat">
+          <div class="hstat-num">12K+</div>
+          <div class="hstat-label">Active Members</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">98%</div>
+          <div class="hstat-label">Success Rate</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">15+</div>
+          <div class="hstat-label">Expert Coaches</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">24/7</div>
+          <div class="hstat-label">Open All Day</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="hero-panel-title">Today's Classes</div>
+      <div class="class-row">
+        <div class="class-emoji">⚡</div>
+        <div class="class-info">
+          <h4>HIIT Burn</h4>
+          <p>Coach Priya Sharma · 20 slots left</p>
+        </div>
+        <div class="class-time"><span class="live-dot"></span>LIVE</div>
+      </div>
+      <div class="class-row">
+        <div class="class-emoji">🥊</div>
+        <div class="class-info">
+          <h4>Boxing Basics</h4>
+          <p>Coach Sneha Mehta · 12 slots left</p>
+        </div>
+        <div class="class-time">08:30 AM</div>
+      </div>
+      <div class="class-row">
+        <div class="class-emoji">🏋️</div>
+        <div class="class-info">
+          <h4>Powerlifting</h4>
+          <p>Coach Arjun Khanna · 8 slots left</p>
+        </div>
+        <div class="class-time">10:00 AM</div>
+      </div>
+      <div class="class-row">
+        <div class="class-emoji">🧘</div>
+        <div class="class-info">
+          <h4>Yoga & Recovery</h4>
+          <p>Coach Meera Iyer · 18 slots left</p>
+        </div>
+        <div class="class-time">06:00 PM</div>
+      </div>
+      <div class="class-row">
+        <div class="class-emoji">🔥</div>
+        <div class="class-info">
+          <h4>CrossFit WOD</h4>
+          <p>Coach Rahul Nair · 5 slots left</p>
+        </div>
+        <div class="class-time">07:30 PM</div>
+      </div>
+      <a href="#contact" class="btn-neon" style="text-align:center;margin-top:0.5rem;">Book a Class →</a>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="mq-track" aria-hidden="true">
+    <div class="mq-item">Strength Training</div>
+    <div class="mq-item">HIIT Classes</div>
+    <div class="mq-item">Personal Training</div>
+    <div class="mq-item">Boxing & MMA</div>
+    <div class="mq-item">Nutrition Plans</div>
+    <div class="mq-item">Cardio Zone</div>
+    <div class="mq-item">Recovery Suite</div>
+    <div class="mq-item">CrossFit WOD</div>
+    <div class="mq-item">Body Transformation</div>
+    <div class="mq-item">Strength Training</div>
+    <div class="mq-item">HIIT Classes</div>
+    <div class="mq-item">Personal Training</div>
+    <div class="mq-item">Boxing & MMA</div>
+    <div class="mq-item">Nutrition Plans</div>
+    <div class="mq-item">Cardio Zone</div>
+    <div class="mq-item">Recovery Suite</div>
+    <div class="mq-item">CrossFit WOD</div>
+    <div class="mq-item">Body Transformation</div>
+  </div>
+</div>
+
+<!-- ===================== FEATURES ===================== -->
+<section class="features-section" id="features">
+  <div class="eyebrow">Why IronPeak</div>
+  <div class="sec-title">World-Class Facilities<br>Built For <em>Champions</em></div>
+  <p class="sec-desc">Every square foot of IronPeak is engineered for results — from elite-grade equipment to expert programming that removes all the guesswork.</p>
+  <div class="feat-grid">
+    <div class="feat-card ani">
+      <div class="feat-num">01</div>
+      <span class="feat-icon">⚡</span>
+      <h3>Modern Equipment</h3>
+      <p>200+ premium machines from Technogym and Life Fitness. Free weights from 2.5 kg to 200 kg. Everything updated quarterly to keep you ahead of the curve.</p>
+      <span class="feat-tag">200+ Machines</span>
+    </div>
+    <div class="feat-card ani ani-d1">
+      <div class="feat-num">02</div>
+      <span class="feat-icon">🏆</span>
+      <h3>Expert Trainers</h3>
+      <p>15 NSCA-certified coaches with real competition backgrounds. Every trainer builds your program from scratch — no cookie-cutter templates, ever.</p>
+      <span class="feat-tag">NSCA Certified</span>
+    </div>
+    <div class="feat-card ani ani-d2">
+      <div class="feat-num">03</div>
+      <span class="feat-icon">🥗</span>
+      <h3>Nutrition Plans</h3>
+      <p>Registered dietitians craft meal strategies around your blood work, goals, and schedule. Science-backed. Flexible. Sustainable beyond the first 30 days.</p>
+      <span class="feat-tag">RD Approved</span>
+    </div>
+    <div class="feat-card ani ani-d3">
+      <div class="feat-num">04</div>
+      <span class="feat-icon">🕐</span>
+      <h3>Flexible Schedule</h3>
+      <p>Open 24 hours, every single day. 60+ weekly group classes from 5 AM to midnight. No schedule clash excuses — we're here whenever you are ready.</p>
+      <span class="feat-tag">24/7 Access</span>
+    </div>
+    <div class="feat-card ani">
+      <div class="feat-num">05</div>
+      <span class="feat-icon">🔥</span>
+      <h3>Cardio & HIIT Zone</h3>
+      <p>Dedicated 6,000 sq ft floor with assault bikes, treadmills, rowers, ski ergs, and battle ropes. Burn calories at a rate that textbooks call "unreasonable."</p>
+      <span class="feat-tag">6,000 Sq Ft</span>
+    </div>
+    <div class="feat-card ani ani-d1">
+      <div class="feat-num">06</div>
+      <span class="feat-icon">🥊</span>
+      <h3>Boxing & MMA</h3>
+      <p>Full-size boxing ring, cage, heavy bags, speed bags, double-end bags, and Muay Thai pads. Beginner-friendly to competition-ready in the same space.</p>
+      <span class="feat-tag">Pro Ring</span>
+    </div>
+    <div class="feat-card ani ani-d2">
+      <div class="feat-num">07</div>
+      <span class="feat-icon">💆</span>
+      <h3>Recovery Suite</h3>
+      <p>Ice plunge baths, steam room, sauna, infrared therapy, NormaTec compression boots, and foam-roll stations. Because recovery IS the workout.</p>
+      <span class="feat-tag">Full Recovery</span>
+    </div>
+    <div class="feat-card ani ani-d3">
+      <div class="feat-num">08</div>
+      <span class="feat-icon">📲</span>
+      <h3>IronPeak App</h3>
+      <p>Book classes, track every rep, log nutrition, message your trainer, and see progress photos side-by-side — your entire fitness life in one app.</p>
+      <span class="feat-tag">iOS & Android</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<div class="about-strip">
+  <div class="about-inner">
+    <div class="about-img-wrap">
+      <div class="about-img-box">
+        <div class="about-img-inner">
+          <img src="image.png" alt="Gym" >
+        </div>
+        <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(200,255,0,0.04),transparent);"></div>
+        <!-- Decorative stats overlaid -->
+        <div style="position:absolute;top:1.5rem;left:1.5rem;background:var(--neon);padding:1rem 1.25rem;color:#000;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:2.5rem;line-height:1;letter-spacing:2px;">12K+</div>
+          <div style="font-size:0.62rem;font-weight:700;letter-spacing:2px;">MEMBERS</div>
+        </div>
+        <div style="position:absolute;top:1.5rem;right:1.5rem;background:var(--card);border:1px solid var(--border);padding:1rem 1.25rem;text-align:center;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:2.5rem;line-height:1;color:var(--neon);letter-spacing:2px;">15+</div>
+          <div style="font-size:0.62rem;font-weight:700;letter-spacing:2px;color:var(--muted);">COACHES</div>
+        </div>
+        <div style="position:absolute;bottom:1.5rem;left:50%;transform:translateX(-50%);background:var(--card2);border:1px solid var(--border);padding:0.75rem 2rem;white-space:nowrap;">
+          <div style="font-size:0.65rem;font-weight:700;letter-spacing:2px;color:var(--muted);margin-bottom:4px;">ESTABLISHED</div>
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:1.8rem;letter-spacing:4px;line-height:1;">2015 · MUMBAI</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-right">
+      <div class="eyebrow">Our Story</div>
+      <h2>10 Years of Building<br>Mumbai's Best Bodies</h2>
+      <p>IronPeak was founded in 2015 by competitive athlete Arjun Khanna with a single goal: build the gym that serious athletes actually deserve. No gimmicks. No overcrowding. No obsolete equipment. Just a space engineered around results.</p>
+      <p>Today, we house 15 certified coaches, 12,000 active members, and one of the most advanced training floors in Maharashtra — and we're still improving every month.</p>
+      <ul class="about-list">
+        <li>NSCA-certified coaching staff with average 8+ years experience</li>
+        <li>Body composition scanning available to all Pro and Elite members</li>
+        <li>Quarterly equipment upgrades — voted on by our members</li>
+        <li>Free nutrition consultation included with every new membership</li>
+        <li>Zero joining fee for the first 100 members this month</li>
+      </ul>
+      <a href="#contact" class="btn-neon">Book a Free Tour →</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== MEMBERSHIP ===================== -->
+<section id="membership">
+  <div class="eyebrow">Pricing</div>
+  <div class="sec-title">Choose Your <em>Plan</em></div>
+  <p class="sec-desc">No lock-in contracts. No hidden fees. Cancel anytime. Every plan includes a free first week so you can feel the IronPeak difference before you commit a rupee.</p>
+  <div class="plans-grid">
+    <!-- BASIC -->
+    <div class="plan ani">
+      <div class="plan-icon">🏃</div>
+      <div class="plan-name">Basic</div>
+      <div class="plan-tagline">Perfect for getting started on your fitness journey</div>
+      <div class="plan-price">
+        <span class="curr">₹</span><span class="amt">999</span><span class="per"> / month</span>
+      </div>
+      <ul class="plan-feats">
+        <li><span class="ck">✓</span> Full gym floor access (all equipment)</li>
+        <li><span class="ck">✓</span> Dedicated cardio zone</li>
+        <li><span class="ck">✓</span> Locker room & shower</li>
+        <li><span class="ck">✓</span> IronPeak mobile app</li>
+        <li><span class="ck">✓</span> 1 free PT session on sign-up</li>
+        <li class="off"><span class="no">✗</span> Group fitness classes</li>
+        <li class="off"><span class="no">✗</span> Personal trainer sessions</li>
+        <li class="off"><span class="no">✗</span> Nutrition plan</li>
+        <li class="off"><span class="no">✗</span> Recovery suite</li>
+      </ul>
+      <button class="plan-btn" onclick="scrollContact()">Get Started — Free Week</button>
+    </div>
+    <!-- PRO -->
+    <div class="plan popular ani ani-d1">
+      <div class="pop-badge">MOST POPULAR</div>
+      <div class="plan-icon">⚡</div>
+      <div class="plan-name">Pro</div>
+      <div class="plan-tagline">For serious athletes who want expert guidance</div>
+      <div class="plan-price">
+        <span class="curr">₹</span><span class="amt">1,999</span><span class="per"> / month</span>
+      </div>
+      <ul class="plan-feats">
+        <li><span class="ck">✓</span> Everything in Basic</li>
+        <li><span class="ck">✓</span> Unlimited group fitness classes</li>
+        <li><span class="ck">✓</span> 4 personal trainer sessions / month</li>
+        <li><span class="ck">✓</span> Custom nutrition plan (RD-built)</li>
+        <li><span class="ck">✓</span> Full recovery suite access</li>
+        <li><span class="ck">✓</span> Monthly body composition scan</li>
+        <li><span class="ck">✓</span> Boxing & MMA classes</li>
+        <li><span class="ck">✓</span> Priority class booking</li>
+        <li class="off"><span class="no">✗</span> Unlimited PT sessions</li>
+      </ul>
+      <button class="plan-btn" onclick="scrollContact()">Get Pro — Free Week</button>
+    </div>
+    <!-- ELITE -->
+    <div class="plan ani ani-d2">
+      <div class="plan-icon">🏆</div>
+      <div class="plan-name">Elite</div>
+      <div class="plan-tagline">The complete IronPeak experience — no compromises</div>
+      <div class="plan-price">
+        <span class="curr">₹</span><span class="amt">3,499</span><span class="per"> / month</span>
+      </div>
+      <ul class="plan-feats">
+        <li><span class="ck">✓</span> Everything in Pro</li>
+        <li><span class="ck">✓</span> Unlimited PT sessions</li>
+        <li><span class="ck">✓</span> Dedicated locker (your own)</li>
+        <li><span class="ck">✓</span> Quarterly performance assessment</li>
+        <li><span class="ck">✓</span> Weekly nutrition check-in call</li>
+        <li><span class="ck">✓</span> 4 guest passes per month</li>
+        <li><span class="ck">✓</span> Supplement & gear discounts 20%</li>
+        <li><span class="ck">✓</span> Early access to new programs</li>
+        <li><span class="ck">✓</span> VIP lounge & protein bar access</li>
+      </ul>
+      <button class="plan-btn" onclick="scrollContact()">Go Elite — Free Week</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TRAINERS ===================== -->
+<section class="trainers-section" id="trainers">
+  <div class="eyebrow">The Coaches</div>
+  <div class="sec-title">Train With <em>Champions</em></div>
+  <p class="sec-desc">Our coaches don't just instruct — they've competed at state and national level. They know the difference between training and actually transforming.</p>
+  <div class="trainers-grid">
+    <div class="trainer ani">
+      <div class="trainer-photo" style="background:linear-gradient(160deg,#0d0d00,#1a1a00);">
+        <div class="trainer-initials" style="color:rgba(200,255,0,0.15);">AK</div>
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:2;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:5rem;color:rgba(200,255,0,0.2);letter-spacing:3px;">AK</div>
+        </div>
+        <div style="position:absolute;top:1rem;left:1rem;z-index:4;">
+          <div style="background:var(--neon);color:#000;font-size:0.6rem;font-weight:800;letter-spacing:2px;padding:4px 10px;">HEAD COACH</div>
+        </div>
+        <div class="trainer-overlay">
+          <div class="role">Strength & Powerlifting</div>
+        </div>
+      </div>
+      <div class="trainer-body">
+        <h3>Arjun Khanna</h3>
+        <p>National-level powerlifter. 10 years coaching beginners to state champions. His programming is surgical — every session has a measurable purpose.</p>
+        <div class="trainer-chips">
+          <span class="chip">Powerlifting</span>
+          <span class="chip">Hypertrophy</span>
+          <span class="chip">Injury Rehab</span>
+        </div>
+        <div class="trainer-stat">
+          <div class="ts-item"><strong>10+</strong><span>Years Exp</span></div>
+          <div class="ts-item"><strong>340+</strong><span>Clients</span></div>
+          <div class="ts-item"><strong>98%</strong><span>Rate</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="trainer ani ani-d1">
+      <div class="trainer-photo" style="background:linear-gradient(160deg,#0d000a,#1a0015);">
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:2;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:5rem;color:rgba(244,114,182,0.2);letter-spacing:3px;">PS</div>
+        </div>
+        <div style="position:absolute;top:1rem;left:1rem;z-index:4;">
+          <div style="background:var(--pink);color:#fff;font-size:0.6rem;font-weight:800;letter-spacing:2px;padding:4px 10px;">HIIT SPECIALIST</div>
+        </div>
+        <div class="trainer-overlay">
+          <div class="role" style="color:var(--pink);">Cardio & HIIT</div>
+        </div>
+      </div>
+      <div class="trainer-body">
+        <h3>Priya Sharma</h3>
+        <p>Certified HIIT coach and competitive marathon runner. Her 6 AM class is the hardest 45 minutes you'll ever love. Contagious energy, no excuses tolerated.</p>
+        <div class="trainer-chips">
+          <span class="chip">HIIT</span>
+          <span class="chip">Running</span>
+          <span class="chip">Endurance</span>
+        </div>
+        <div class="trainer-stat">
+          <div class="ts-item"><strong>7+</strong><span>Years Exp</span></div>
+          <div class="ts-item"><strong>280+</strong><span>Clients</span></div>
+          <div class="ts-item"><strong>4.9★</strong><span>Rating</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="trainer ani ani-d2">
+      <div class="trainer-photo" style="background:linear-gradient(160deg,#001020,#001a30);">
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:2;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:5rem;color:rgba(56,189,248,0.2);letter-spacing:3px;">RN</div>
+        </div>
+        <div style="position:absolute;top:1rem;left:1rem;z-index:4;">
+          <div style="background:var(--blue);color:#000;font-size:0.6rem;font-weight:800;letter-spacing:2px;padding:4px 10px;">DIETITIAN</div>
+        </div>
+        <div class="trainer-overlay">
+          <div class="role" style="color:var(--blue);">Nutrition & Body Recomp</div>
+        </div>
+      </div>
+      <div class="trainer-body">
+        <h3>Rahul Nair</h3>
+        <p>Registered dietitian and certified strength coach. His recomp clients routinely lose 20+ kg while building measurable muscle. Evidence-based, zero pseudoscience.</p>
+        <div class="trainer-chips">
+          <span class="chip">Fat Loss</span>
+          <span class="chip">Nutrition</span>
+          <span class="chip">Muscle Gain</span>
+        </div>
+        <div class="trainer-stat">
+          <div class="ts-item"><strong>8+</strong><span>Years Exp</span></div>
+          <div class="ts-item"><strong>390+</strong><span>Clients</span></div>
+          <div class="ts-item"><strong>4.8★</strong><span>Rating</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="trainer ani ani-d3">
+      <div class="trainer-photo" style="background:linear-gradient(160deg,#100010,#1a001a);">
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:2;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:5rem;color:rgba(167,139,250,0.2);letter-spacing:3px;">SM</div>
+        </div>
+        <div style="position:absolute;top:1rem;left:1rem;z-index:4;">
+          <div style="background:var(--purple);color:#fff;font-size:0.6rem;font-weight:800;letter-spacing:2px;padding:4px 10px;">CHAMPION</div>
+        </div>
+        <div class="trainer-overlay">
+          <div class="role" style="color:var(--purple);">Boxing & MMA</div>
+        </div>
+      </div>
+      <div class="trainer-body">
+        <h3>Sneha Mehta</h3>
+        <p>State-level kickboxing champion with 6 years coaching combat sports. Her sessions blend technical precision with brutal conditioning. You will not be bored.</p>
+        <div class="trainer-chips">
+          <span class="chip">Boxing</span>
+          <span class="chip">Kickboxing</span>
+          <span class="chip">MMA</span>
+        </div>
+        <div class="trainer-stat">
+          <div class="ts-item"><strong>6+</strong><span>Years Exp</span></div>
+          <div class="ts-item"><strong>210+</strong><span>Clients</span></div>
+          <div class="ts-item"><strong>4.9★</strong><span>Rating</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BMI ===================== -->
+<section class="bmi-section" id="bmi">
+  <div class="eyebrow">Health Check</div>
+  <div class="sec-title">Know Your <em>Numbers</em></div>
+  <p class="sec-desc">Your Body Mass Index is the starting point of every honest fitness conversation. Calculate yours in seconds and find out exactly where you stand.</p>
+  <div class="bmi-grid">
+    <div class="bmi-left">
+      <h2>BMI Calculator</h2>
+      <p>Enter your height and weight and we'll instantly calculate your BMI, tell you which category you fall into, and what your next step should be. Our coaches use this alongside body fat scans and movement assessments for a complete picture.</p>
+      <div class="bmi-ranges">
+        <div class="bmi-range">
+          <div class="rng-label">Underweight</div>
+          <div class="rng-val" style="color:var(--blue);">Below 18.5</div>
+        </div>
+        <div class="bmi-range">
+          <div class="rng-label">Normal Weight</div>
+          <div class="rng-val" style="color:var(--neon);">18.5 – 24.9</div>
+        </div>
+        <div class="bmi-range">
+          <div class="rng-label">Overweight</div>
+          <div class="rng-val" style="color:var(--orange);">25 – 29.9</div>
+        </div>
+        <div class="bmi-range">
+          <div class="rng-label">Obese</div>
+          <div class="rng-val" style="color:var(--red);">30 and above</div>
+        </div>
+      </div>
+      <div style="margin-top:2rem;padding:1.5rem;background:var(--card);border:1px solid var(--border);">
+        <div style="font-size:0.65rem;font-weight:700;letter-spacing:2.5px;color:var(--muted);text-transform:uppercase;margin-bottom:0.75rem;">Note from our coaches</div>
+        <p style="font-size:0.8rem;color:var(--muted);line-height:1.7;">BMI is a useful starting indicator, not the full story. Muscle weighs more than fat — a professional athlete may register as "overweight" by BMI alone. We always combine BMI with body composition testing, measurements, and lifestyle context before building your program.</p>
+      </div>
+    </div>
+    <div class="bmi-right">
+      <div class="bmi-form-head">⚡ CALCULATE YOUR BMI</div>
+      <div class="bmi-form-body">
+        <div class="bmi-field">
+          <label>Your Height</label>
+          <div class="bmi-field-row">
+            <input type="number" id="ht" placeholder="Enter height e.g. 175" min="100" max="250">
+            <span class="bmi-unit-tag">CM</span>
+          </div>
+        </div>
+        <div class="bmi-field">
+          <label>Your Weight</label>
+          <div class="bmi-field-row">
+            <input type="number" id="wt" placeholder="Enter weight e.g. 75" min="20" max="300">
+            <span class="bmi-unit-tag">KG</span>
+          </div>
+        </div>
+        <button class="bmi-calc" onclick="calcBMI()">Calculate My BMI Now →</button>
+        <div id="bmiOut">
+          <div style="display:flex;align-items:flex-end;gap:1rem;margin-bottom:0.75rem;">
+            <div class="bmi-num" id="bmiNum">--</div>
+            <div style="padding-bottom:0.6rem;">
+              <div style="font-size:0.6rem;color:var(--muted);letter-spacing:2px;text-transform:uppercase;">Your BMI</div>
+              <div class="bmi-cat" id="bmiCat">--</div>
+            </div>
+          </div>
+          <div class="bmi-bar-wrap">
+            <div class="bmi-bar-bg"><div class="bmi-bar-fill" id="bmiBar"></div></div>
+            <div class="bmi-ticks">
+              <span>Underweight<br>&lt;18.5</span>
+              <span>Normal<br>18.5–25</span>
+              <span>Overweight<br>25–30</span>
+              <span>Obese<br>30+</span>
+            </div>
+          </div>
+          <div class="bmi-msg" id="bmiMsg"></div>
+          <a href="#contact" class="bmi-calc" style="display:block;text-align:center;margin-top:1rem;text-decoration:none;">Book Free Consultation →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="testimonials-section" id="testimonials">
+  <div class="eyebrow">Member Results</div>
+  <div class="sec-title">Real People. <em>Real Transformations.</em></div>
+  <p class="sec-desc">These aren't before-after photos with fine print. These are IronPeak members who changed their lives through consistent training, proper nutrition, and expert guidance.</p>
+  <div class="testi-grid">
+    <div class="testi ani">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"I lost 22 kg in 6 months working with Arjun. His programming was precise — every session had a specific purpose, not just "work hard." I've tried three gyms before IronPeak. Nothing came close. The coaches actually care about your progress, not just your membership fee."</p>
+      <div class="testi-author">
+        <div class="testi-av" style="background:var(--neon);color:#000;">VR</div>
+        <div>
+          <div class="testi-name">Vikram Reddy</div>
+          <div class="testi-role">Software Engineer · 34 years old</div>
+        </div>
+      </div>
+      <div class="testi-result">🔥 Lost 22 kg in 6 months · Deadlift: 60 kg → 160 kg</div>
+    </div>
+    <div class="testi ani ani-d1">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"As a working mum of two, I thought gym was something I'd do 'someday.' Priya's 6 AM HIIT class changed everything. The 24/7 access means I can go after the kids sleep. I'm stronger at 38 than I was at 22. IronPeak didn't just change my body — it changed how I see myself."</p>
+      <div class="testi-author">
+        <div class="testi-av" style="background:var(--pink);color:#fff;">AM</div>
+        <div>
+          <div class="testi-name">Ananya Malik</div>
+          <div class="testi-role">Marketing Director · 38 years old</div>
+        </div>
+      </div>
+      <div class="testi-result">⚡ Dropped 3 dress sizes · Energy levels transformed</div>
+    </div>
+    <div class="testi ani">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Rahul's nutrition plan was the missing piece I'd been chasing for 4 years. Combined with the strength program, I added 8 kg of clean muscle in just 4 months. My body fat went from 22% to 13%. The monthly body scan to track real progress is worth the Pro membership alone."</p>
+      <div class="testi-author">
+        <div class="testi-av" style="background:var(--blue);color:#000;">KP</div>
+        <div>
+          <div class="testi-name">Kartik Patel</div>
+          <div class="testi-role">Entrepreneur · 27 years old</div>
+        </div>
+      </div>
+      <div class="testi-result">💪 +8 kg muscle · Body fat 22% → 13% in 4 months</div>
+    </div>
+    <div class="testi ani ani-d1">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Sneha's boxing classes are the best therapy and training I've ever experienced. I joined knowing nothing about combat sports. Six months later I won my first amateur bout. The discipline she teaches goes way beyond the gym — my focus at work, my sleep, my confidence — all changed."</p>
+      <div class="testi-author">
+        <div class="testi-av" style="background:var(--purple);color:#fff;">DS</div>
+        <div>
+          <div class="testi-name">Divya Singh</div>
+          <div class="testi-role">Doctor · 31 years old</div>
+        </div>
+      </div>
+      <div class="testi-result">🥊 Won first amateur bout · Complete lifestyle transformation</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact">
+  <div class="eyebrow">Get In Touch</div>
+  <div class="sec-title">Start Your <em>Journey</em> Today</div>
+  <p class="sec-desc">Fill in the form and our team will reach out within 2 hours. First consultation and first week are completely free — no credit card, no commitment.</p>
+  <div class="contact-grid">
+    <div class="contact-left ani">
+      <div class="info-cards">
+        <div class="info-card">
+          <div class="info-card-icon">📍</div>
+          <div>
+            <h4>Location</h4>
+            <p>Plot 42, Lokhandwala Complex<br>Andheri West, Mumbai 400058</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="info-card-icon">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <p>+91 98765 43210<br>+91 98765 43211</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="info-card-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <p>hello@ironpeakgym.in<br>trainers@ironpeakgym.in</p>
+          </div>
+        </div>
+      </div>
+      <div class="hours-table" style="margin-top:1.5rem;">
+        <div style="padding:1rem 1.25rem;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:8px;">
+          <span style="font-size:0.65rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--neon);">🕐 Gym Hours</span>
+        </div>
+        <div class="hr-row"><span>Gym Floor</span><span style="color:var(--neon);">24 / 7 / 365</span></div>
+        <div class="hr-row"><span>Staff On-Site</span><span>6:00 AM – 11:00 PM</span></div>
+        <div class="hr-row"><span>Group Classes</span><span>6:00 AM – 9:00 PM</span></div>
+        <div class="hr-row"><span>Personal Training</span><span>7:00 AM – 10:00 PM</span></div>
+        <div class="hr-row"><span>Recovery Suite</span><span>8:00 AM – 9:00 PM</span></div>
+      </div>
+      <!-- Mini map placeholder -->
+      <div style="margin-top:1.5rem;background:var(--card);border:1px solid var(--border);padding:2rem;text-align:center;">
+        <div style="font-size:2.5rem;margin-bottom:0.75rem;">🗺️</div>
+        <div style="font-size:0.75rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:0.4rem;">Find Us On</div>
+        <div style="font-size:0.95rem;font-weight:500;margin-bottom:1rem;">Andheri West, Mumbai</div>
+        <a href="https://maps.google.com" target="_blank" style="font-size:0.72rem;color:var(--neon);font-weight:600;letter-spacing:1px;border-bottom:1px solid rgba(200,255,0,0.3);">Open Google Maps →</a>
+      </div>
+    </div>
+    <div class="contact-form-wrap ani ani-d1">
+      <div class="form-head">
+        <div>
+          <h3>Book Your Free Trial</h3>
+          <p>Response guaranteed within 2 hours · No commitment required</p>
+        </div>
+      </div>
+      <div class="form-body">
+        <div class="f-row">
+          <div class="f-field">
+            <label>First Name</label>
+            <input type="text" placeholder="Rahul">
+          </div>
+          <div class="f-field">
+            <label>Last Name</label>
+            <input type="text" placeholder="Sharma">
+          </div>
+        </div>
+        <div class="f-field">
+          <label>Email Address</label>
+          <input type="email" placeholder="you@example.com">
+        </div>
+        <div class="f-row">
+          <div class="f-field">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+91 98765 43210">
+          </div>
+          <div class="f-field">
+            <label>Age</label>
+            <input type="number" placeholder="28">
+          </div>
+        </div>
+        <div class="f-field">
+          <label>I'm Interested In</label>
+          <select>
+            <option value="">— Select a plan or service —</option>
+            <option>Free Trial Session (1 Week)</option>
+            <option>Basic Membership — ₹999/mo</option>
+            <option>Pro Membership — ₹1,999/mo</option>
+            <option>Elite Membership — ₹3,499/mo</option>
+            <option>Personal Training Only</option>
+            <option>Nutrition Coaching</option>
+            <option>Group Classes</option>
+            <option>Boxing & MMA Program</option>
+          </select>
+        </div>
+        <div class="f-field">
+          <label>Your Primary Goal</label>
+          <select>
+            <option value="">— What are you training for? —</option>
+            <option>Lose Body Fat</option>
+            <option>Build Muscle & Strength</option>
+            <option>Improve Fitness & Endurance</option>
+            <option>Learn Boxing or MMA</option>
+            <option>Sports Performance</option>
+            <option>Overall Health & Wellness</option>
+          </select>
+        </div>
+        <div class="f-field">
+          <label>Message (Optional)</label>
+          <textarea placeholder="Tell us about your fitness goals, any injuries we should know about, or questions you have..."></textarea>
+        </div>
+        <button class="form-submit" id="submitBtn" onclick="handleSubmit(event)">
+          Send Message & Book Free Trial →
+        </button>
+        <p style="font-size:0.7rem;color:var(--dim);margin-top:1rem;text-align:center;">
+          🔒 We never share your information. Your data stays with us.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="footer-top">
+    <div class="foot-brand">
+      <a href="#home" class="logo">Iron<em>Peak</em></a>
+      <p>Mumbai's premier training destination since 2015. Where ordinary people become extraordinary athletes. Open 24 hours, every day of the year.</p>
+      <div class="socials">
+        <a class="soc" href="#" title="Instagram">📸</a>
+        <a class="soc" href="#" title="YouTube">▶</a>
+        <a class="soc" href="#" title="Facebook">f</a>
+        <a class="soc" href="#" title="WhatsApp">💬</a>
+        <a class="soc" href="#" title="Twitter/X">𝕏</a>
+      </div>
+    </div>
+    <div>
+      <h5>Navigate</h5>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Facilities</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#trainers">Our Trainers</a></li>
+        <li><a href="#bmi">BMI Calculator</a></li>
+        <li><a href="#testimonials">Member Stories</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Programs</h5>
+      <ul>
+        <li><a href="#">Strength Training</a></li>
+        <li><a href="#">HIIT & Cardio</a></li>
+        <li><a href="#">Boxing & MMA</a></li>
+        <li><a href="#">Yoga & Recovery</a></li>
+        <li><a href="#">CrossFit WOD</a></li>
+        <li><a href="#">Personal Training</a></li>
+        <li><a href="#">Nutrition Coaching</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#">About IronPeak</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Blog & Articles</a></li>
+        <li><a href="#">Press Kit</a></li>
+        <li><a href="#">Partner With Us</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bot">
+    <p>© 2025 <em>IronPeak</em> Gym. All rights reserved. Andheri West, Mumbai, India.</p>
+    <p>Designed for <em>champions</em>. Built for everyone.</p>
+  </div>
+</footer>
+
+<script src="script.js" ></script>
+
+</body>
+</html>
